@@ -8,11 +8,10 @@ Prioritized queue of upcoming problems so every daily 15–40 minute DSA rep sta
 
 | Order | Problem | Link | Core Pattern | Target Complexity | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 1 | **LC 268 — Missing Number** | [LeetCode 268](https://leetcode.com/problems/missing-number/) | Bitwise XOR or `N*(N+1)//2 - sum(nums)` | `O(N)` / `O(1)` | `[ ]` Up Next |
-| 2 | **LC 136 — Single Number** | [LeetCode 136](https://leetcode.com/problems/single-number/) | XOR accumulator (`a ^ a = 0`) | `O(N)` / `O(1)` | `[ ]` Up Next |
-| 3 | **Second Largest Element (No Sorting)** | [Striver A2Z 3.1](https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/) | Track `largest` & `second_largest` in one pass | `O(N)` / `O(1)` | `[ ]` Queued |
-| 4 | **LC 189 — Rotate Array by K** | [LeetCode 189](https://leetcode.com/problems/rotate-array/) | Reverse whole, reverse `[0:k]`, reverse `[k:n]` | `O(N)` / `O(1)` | `[ ]` Queued |
-| 5 | **LC 1 — Two Sum** | [LeetCode 1](https://leetcode.com/problems/two-sum/) | Hash map `target - num -> index` | `O(N)` / `O(N)` | `[ ]` Queued |
+| 1 | **Second Largest Element (No Sorting)** | [Striver A2Z 3.1](https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/) | Track `largest` & `second_largest` in one pass | `O(N)` / `O(1)` | `[ ]` Up Next |
+| 2 | **LC 189 — Rotate Array by K** | [LeetCode 189](https://leetcode.com/problems/rotate-array/) | Reverse whole, reverse `[0:k]`, reverse `[k:n]` | `O(N)` / `O(1)` | `[ ]` Up Next |
+| 3 | **LC 1 — Two Sum** | [LeetCode 1](https://leetcode.com/problems/two-sum/) | Hash map `target - num -> index` | `O(N)` / `O(N)` | `[ ]` Queued |
+| 4 | **LC 121 — Best Time to Buy and Sell Stock** | [LeetCode 121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Track running `min_price` + `max_profit` | `O(N)` / `O(1)` | `[ ]` Queued |
 
 ---
 
