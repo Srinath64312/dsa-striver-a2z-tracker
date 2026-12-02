@@ -1,32 +1,36 @@
 # 🧠 DSA & LeetCode Tracker — Striver's A2Z Sheet
 
-![Target](https://img.shields.io/badge/Milestone-200%2B%20Problems-blue?style=for-the-badge)
-![Solved](https://img.shields.io/badge/Solved-2-brightgreen?style=for-the-badge)
-![Curriculum](https://img.shields.io/badge/Track-Striver%20A2Z%20Sheet-orange?style=for-the-badge)
-![Profile](https://img.shields.io/badge/KLH-Y25%20B.Tech%20CSE-0e2a52?style=for-the-badge)
+![Target](https://img.shields.io/badge/LeetCode%20Goal-200%2B%20Problems-blue?style=for-the-badge)
+![LeetCode Solved](https://img.shields.io/badge/LeetCode%20Solved-3%20%2F%20200-brightgreen?style=for-the-badge)
+![Striver Sheet](https://img.shields.io/badge/Track-Striver%20A2Z%20Sheet-orange?style=for-the-badge)
+![Profile](https://img.shields.io/badge/LeetCode-Srinath64312-0e2a52?style=for-the-badge)
 
-Personal Data Structures & Algorithms tracker maintained by **Konda Venkata Srinath** (`KL University Hyderabad — Y25 CSE`).  
-Tracks verified LeetCode / Striver A2Z submissions with clean, optimal implementations, complexity analysis, and the upcoming problem queue toward the **200+ Problem Milestone** (`80 Easy + 100 Medium + 20 Hard`).
+Personal Data Structures & Algorithms tracker maintained by **Konda Venkata Srinath** ([LeetCode: Srinath64312](https://leetcode.com/u/Srinath64312/) | `KL University Hyderabad — Y25 CSE`).  
+Synchronized directly against verified LeetCode & Striver A2Z submissions with optimal Python solutions, complexity notes, and the upcoming problem queue toward the **200+ LeetCode Milestone** (`80 Easy + 100 Medium + 20 Hard`).
 
 ---
 
-## 📊 Progress Overview
+## 📊 LeetCode Progress Overview
 
-| Category | Target | Solved | Remaining |
+| Category | Target | Solved (LeetCode) | Remaining |
 | :--- | :---: | :---: | :---: |
-| **Easy** | 80 | 2 | 78 |
+| **Easy** | 80 | 3 | 77 |
 | **Medium** | 100 | 0 | 100 |
 | **Hard** | 20 | 0 | 20 |
-| **Total** | **200** | **2** | **198** |
+| **Total LeetCode** | **200** | **3** | **197** |
+
+*(Plus 1 Striver-exclusive platform problem logged: Selection Sort #1031)*
 
 ---
 
 ## ✅ Completed Questions (With Solutions & Complexity)
 
-| # | Step / Topic | Problem | Difficulty | Pattern | Time | Space | Solution | Notes |
-| :-: | :--- | :--- | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1 | Step 2: Sorting | [Selection Sort (Striver #1031)](https://takeuforward.org/sorting/selection-sort-algorithm/) | Easy | In-place Min Selection | `O(N^2)` | `O(1)` | [selection_sort.py](./step_02_sorting/selection_sort.py) | Accepted; selects minimum from unsorted suffix and swaps to front. |
-| 2 | Step 3.1: Arrays | [LC 26 — Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers (Slow/Fast) | `O(N)` | `O(1)` | [lc_0026_remove_duplicates.py](./step_03_arrays/easy/lc_0026_remove_duplicates.py) | Accepted (`1 ms`, beats `71.27%`). |
+| # | Step / Topic | Problem | Platform | Difficulty | Pattern | Time | Space | Solution | Notes |
+| :-: | :--- | :--- | :--- | :---: | :--- | :---: | :---: | :--- | :--- |
+| 1 | Step 2: Sorting | [Selection Sort (#1031)](https://takeuforward.org/sorting/selection-sort-algorithm/) | Striver A2Z | Easy | In-place Min Selection | `O(N^2)` | `O(1)` | [selection_sort.py](./step_02_sorting/selection_sort.py) | Accepted; selects minimum from unsorted suffix and swaps to front. |
+| 2 | Step 3.1: Arrays | [LC 26 — Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | LeetCode | Easy | Two Pointers (Slow/Fast) | `O(N)` | `O(1)` | [lc_0026_remove_duplicates.py](./step_03_arrays/easy/lc_0026_remove_duplicates.py) | Accepted (`python3`, `1 ms`, beats `71.27%`). |
+| 3 | Step 3.1: Arrays | [LC 283 — Move Zeroes](https://leetcode.com/problems/move-zeroes/) | LeetCode | Easy | Two Pointers (Swap) | `O(N)` | `O(1)` | [lc_0283_move_zeroes.py](./step_03_arrays/easy/lc_0283_move_zeroes.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 4 | Step 3.1: Arrays | [LC 485 — Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | LeetCode | Easy | Single-pass Streak Counter | `O(N)` | `O(1)` | [lc_0485_max_consecutive_ones.py](./step_03_arrays/easy/lc_0485_max_consecutive_ones.py) | Accepted (`python3`) — synced from LeetCode profile. |
 
 ---
 
@@ -34,13 +38,11 @@ Tracks verified LeetCode / Striver A2Z submissions with clean, optimal implement
 
 Full queue, pattern hints, and target complexities are tracked in **[NEXT_QUEUE.md](./NEXT_QUEUE.md)**.
 
-### Immediate Queue (Step 3.1 — Arrays Easy)
-- [ ] **[LC 283 — Move Zeroes](https://leetcode.com/problems/move-zeroes/)** *(Two Pointers swap, `O(N)` time, `O(1)` space)*
-- [ ] **[LC 485 — Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/)** *(Single-pass streak counter, `O(N)` time, `O(1)` space)*
+### Immediate Next (Step 3.1 — Arrays Easy)
 - [ ] **Largest & Second Largest Element in an Array** *(Single-pass max + second-max without sorting, `O(N)` time, `O(1)` space)*
-- [ ] **[LC 1752 — Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/)** *(Cyclic drop count <= 1)*
-- [ ] **[LC 189 — Rotate Array](https://leetcode.com/problems/rotate-array/)** *(Reversal algorithm in-place, `O(N)` time, `O(1)` space)*
-- [ ] **[LC 268 — Missing Number](https://leetcode.com/problems/missing-number/)** *(XOR or Gauss sum `N*(N+1)/2`)*
+- [ ] **[LC 1752 — Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/)** *(Count cyclic drops `<= 1`)*
+- [ ] **[LC 189 — Rotate Array](https://leetcode.com/problems/rotate-array/)** *(3-step reversal algorithm in-place, `O(N)` time, `O(1)` space)*
+- [ ] **[LC 268 — Missing Number](https://leetcode.com/problems/missing-number/)** *(Bitwise XOR or Gauss sum `N*(N+1)//2`)*
 - [ ] **[LC 136 — Single Number](https://leetcode.com/problems/single-number/)** *(Bitwise XOR cancellation)*
 
 ### Sorting Basics Backlog (Step 2)
@@ -59,5 +61,7 @@ dsa-striver-a2z-tracker/
 │   └── selection_sort.py                      # Striver #1031
 └── step_03_arrays/
     └── easy/
-        └── lc_0026_remove_duplicates.py       # LeetCode 26 (Two Pointers)
+        ├── lc_0026_remove_duplicates.py       # LeetCode 26 (Two Pointers)
+        ├── lc_0283_move_zeroes.py             # LeetCode 283 (Two Pointers)
+        └── lc_0485_max_consecutive_ones.py    # LeetCode 485 (Streak Counter)
 ```
