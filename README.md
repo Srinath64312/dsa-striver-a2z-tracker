@@ -1,7 +1,7 @@
 # 🧠 DSA & LeetCode Tracker — Striver's A2Z Sheet
 
 ![Target](https://img.shields.io/badge/LeetCode%20Goal-200%2B%20Problems-blue?style=for-the-badge)
-![LeetCode Solved](https://img.shields.io/badge/LeetCode%20Solved-6%20%2F%20200-brightgreen?style=for-the-badge)
+![LeetCode Solved](https://img.shields.io/badge/LeetCode%20Solved-8%20%2F%20200-brightgreen?style=for-the-badge)
 ![Striver Sheet](https://img.shields.io/badge/Track-Striver%20A2Z%20Sheet-orange?style=for-the-badge)
 ![Profile](https://img.shields.io/badge/LeetCode-Srinath64312-0e2a52?style=for-the-badge)
 
@@ -14,10 +14,10 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 
 | Category | Target | Solved (LeetCode) | Remaining |
 | :--- | :---: | :---: | :---: |
-| **Easy** | 80 | 6 | 74 |
-| **Medium** | 100 | 0 | 100 |
+| **Easy** | 80 | 7 | 73 |
+| **Medium** | 100 | 1 | 99 |
 | **Hard** | 20 | 0 | 20 |
-| **Total LeetCode** | **200** | **6** | **194** |
+| **Total LeetCode** | **200** | **8** | **192** |
 
 *(Plus 1 Striver-exclusive platform problem logged: Selection Sort #1031)*
 
@@ -34,6 +34,8 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 | 5 | Step 3.1: Arrays | [LC 1752 — Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | LeetCode | Easy | Circular Drop Count | `O(N)` | `O(1)` | [lc_1752_check_sorted_and_rotated.py](./step_03_arrays/easy/lc_1752_check_sorted_and_rotated.py) | Accepted (`python3`) — synced from LeetCode profile. |
 | 6 | Step 3.1: Arrays | [LC 268 — Missing Number](https://leetcode.com/problems/missing-number/) | LeetCode | Easy | Bitwise XOR | `O(N)` | `O(1)` | [lc_0268_missing_number.py](./step_03_arrays/easy/lc_0268_missing_number.py) | Accepted (`python3`) — synced from LeetCode profile. |
 | 7 | Step 3.1: Arrays | [LC 136 — Single Number](https://leetcode.com/problems/single-number/) | LeetCode | Easy | Bitwise XOR | `O(N)` | `O(1)` | [lc_0136_single_number.py](./step_03_arrays/easy/lc_0136_single_number.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 8 | Step 3.2: Arrays | [LC 1 — Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Easy | Hash Map (`value -> idx`) | `O(N)` | `O(N)` | [lc_0001_two_sum.py](./step_03_arrays/easy/lc_0001_two_sum.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 9 | Step 3.1: Arrays | [LC 189 — Rotate Array](https://leetcode.com/problems/rotate-array/) | LeetCode | Medium | 3-Step In-Place Reversal | `O(N)` | `O(1)` | [lc_0189_rotate_array.py](./step_03_arrays/medium/lc_0189_rotate_array.py) | Accepted (`python3`) — first Medium solved! |
 
 ---
 
@@ -42,11 +44,11 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 Full queue, pattern hints, and target complexities are tracked in **[NEXT_QUEUE.md](./NEXT_QUEUE.md)**.
 
 ### Immediate Next (Step 3.1 & 3.2 — Arrays)
-- [ ] **Largest & Second Largest Element in an Array** *(Single-pass max + second-max without sorting, `O(N)` time, `O(1)` space)*
-- [ ] **[LC 189 — Rotate Array](https://leetcode.com/problems/rotate-array/)** *(3-step reversal algorithm in-place, `O(N)` time, `O(1)` space)*
-- [ ] **[LC 1 — Two Sum](https://leetcode.com/problems/two-sum/)** *(Hash map `target - num -> index`, `O(N)` time, `O(N)` space)*
+- [ ] **[LC 121 — Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)** *(Single-pass `min_price` + `max_profit`, `O(N)` time, `O(1)` space)*
 - [ ] **[LC 75 — Sort Colors](https://leetcode.com/problems/sort-colors/)** *(Dutch National Flag 3-pointer, `O(N)` time, `O(1)` space)*
+- [ ] **[LC 169 — Majority Element](https://leetcode.com/problems/majority-element/)** *(Boyer-Moore Voting Algorithm, `O(N)` time, `O(1)` space)*
 - [ ] **[LC 53 — Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)** *(Kadane's Algorithm, `O(N)` time, `O(1)` space)*
+- [ ] **Largest & Second Largest Element in an Array** *(Single-pass max + second-max without sorting, `O(N)` time, `O(1)` space)*
 
 ### Sorting Basics Backlog (Step 2)
 - [ ] **Bubble Sort** *(Adjacent swap + early-exit flag)*
@@ -63,11 +65,14 @@ dsa-striver-a2z-tracker/
 ├── step_02_sorting/
 │   └── selection_sort.py                      # Striver #1031
 └── step_03_arrays/
-    └── easy/
-        ├── lc_0026_remove_duplicates.py        # LeetCode 26 (Two Pointers)
-        ├── lc_0136_single_number.py            # LeetCode 136 (Bitwise XOR)
-        ├── lc_0268_missing_number.py           # LeetCode 268 (Bitwise XOR)
-        ├── lc_0283_move_zeroes.py              # LeetCode 283 (Two Pointers)
-        ├── lc_0485_max_consecutive_ones.py     # LeetCode 485 (Streak Counter)
-        └── lc_1752_check_sorted_and_rotated.py # LeetCode 1752 (Circular Drops)
+    ├── easy/
+    │   ├── lc_0001_two_sum.py                 # LeetCode 1 (Hash Map)
+    │   ├── lc_0026_remove_duplicates.py       # LeetCode 26 (Two Pointers)
+    │   ├── lc_0136_single_number.py           # LeetCode 136 (Bitwise XOR)
+    │   ├── lc_0268_missing_number.py          # LeetCode 268 (Bitwise XOR)
+    │   ├── lc_0283_move_zeroes.py             # LeetCode 283 (Two Pointers)
+    │   ├── lc_0485_max_consecutive_ones.py    # LeetCode 485 (Streak Counter)
+    │   └── lc_1752_check_sorted_and_rotated.py # LeetCode 1752 (Circular Drops)
+    └── medium/
+        └── lc_0189_rotate_array.py            # LeetCode 189 (3-Step Reversal)
 ```
