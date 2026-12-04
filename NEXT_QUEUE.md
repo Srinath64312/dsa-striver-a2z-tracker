@@ -8,10 +8,10 @@ Prioritized queue of upcoming problems so every daily 15–40 minute DSA rep sta
 
 | Order | Problem | Link | Core Pattern | Target Complexity | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 1 | **LC 53 — Maximum Subarray** | [LeetCode 53](https://leetcode.com/problems/maximum-subarray/) | Kadane's Algorithm (`curr_sum`, `best_sum`) | `O(N)` / `O(1)` | `[ ]` Up Next |
-| 2 | **LC 2149 — Rearrange Array Elements by Sign** | [LeetCode 2149](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Even/odd placement pointers | `O(N)` / `O(N)` | `[ ]` Up Next |
-| 3 | **LC 31 — Next Permutation** | [LeetCode 31](https://leetcode.com/problems/next-permutation/) | Find pivot, swap next greater, reverse suffix | `O(N)` / `O(1)` | `[ ]` Queued |
-| 4 | **LC 128 — Longest Consecutive Sequence** | [LeetCode 128](https://leetcode.com/problems/longest-consecutive-sequence/) | Hash set streak starts where `x - 1 not in s` | `O(N)` / `O(N)` | `[ ]` Queued |
+| 1 | **LC 2149 — Rearrange Array Elements by Sign** | [LeetCode 2149](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Even/odd placement pointers | `O(N)` / `O(N)` | `[ ]` Up Next |
+| 2 | **LC 31 — Next Permutation** | [LeetCode 31](https://leetcode.com/problems/next-permutation/) | Find pivot, swap next greater, reverse suffix | `O(N)` / `O(1)` | `[ ]` Up Next |
+| 3 | **LC 128 — Longest Consecutive Sequence** | [LeetCode 128](https://leetcode.com/problems/longest-consecutive-sequence/) | Hash set streak starts where `x - 1 not in s` | `O(N)` / `O(N)` | `[ ]` Queued |
+| 4 | **LC 560 — Subarray Sum Equals K** | [LeetCode 560](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix sum + frequency hash map | `O(N)` / `O(N)` | `[ ]` Queued |
 | 5 | **Second Largest Element (No Sorting)** | [Striver A2Z 3.1](https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/) | Track `largest` & `second_largest` in one pass | `O(N)` / `O(1)` | `[ ]` Queued |
 
 ---
