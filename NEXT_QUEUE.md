@@ -4,14 +4,14 @@ Prioritized queue of upcoming problems so every daily 15–40 minute DSA rep sta
 
 ---
 
-## 🔥 Priority Batch 1 — Immediate Next (Step 3.2: Array Mediums)
+## 🔥 Priority Batch 1 — Immediate Next (Step 3.2 & 3.3: Matrix & Arrays)
 
 | Order | Problem | Link | Core Pattern | Target Complexity | Status |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| 1 | **LC 560 — Subarray Sum Equals K** | [LeetCode 560](https://leetcode.com/problems/subarray-sum-equals-k/) | Prefix sum + frequency hash map | `O(N)` / `O(N)` | `[ ]` Up Next |
-| 2 | **LC 73 — Set Matrix Zeroes** | [LeetCode 73](https://leetcode.com/problems/set-matrix-zeroes/) | First row/col marker flags | `O(M*N)` / `O(1)` | `[ ]` Up Next |
-| 3 | **LC 48 — Rotate Image** | [LeetCode 48](https://leetcode.com/problems/rotate-image/) | Transpose + reverse each row | `O(N^2)` / `O(1)` | `[ ]` Queued |
-| 4 | **LC 54 — Spiral Matrix** | [LeetCode 54](https://leetcode.com/problems/spiral-matrix/) | 4-boundary traversal (`top, bottom, left, right`) | `O(M*N)` / `O(1)` | `[ ]` Queued |
+| 1 | **LC 54 — Spiral Matrix** | [LeetCode 54](https://leetcode.com/problems/spiral-matrix/) | 4-boundary traversal (`top, bottom, left, right`) | `O(M*N)` / `O(1)` | `[ ]` Up Next |
+| 2 | **LC 118 — Pascal's Triangle** | [LeetCode 118](https://leetcode.com/problems/pascals-triangle/) | Row-by-row DP | `O(N^2)` / `O(N^2)` | `[ ]` Up Next |
+| 3 | **LC 229 — Majority Element II** | [LeetCode 229](https://leetcode.com/problems/majority-element-ii/) | Extended Boyer-Moore (`> n/3`, 2 candidates) | `O(N)` / `O(1)` | `[ ]` Queued |
+| 4 | **LC 15 — 3Sum** | [LeetCode 15](https://leetcode.com/problems/3sum/) | Sort + Two Pointers + skip duplicates | `O(N^2)` / `O(1)` | `[ ]` Queued |
 | 5 | **Second Largest Element (No Sorting)** | [Striver A2Z 3.1](https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/) | Track `largest` & `second_largest` in one pass | `O(N)` / `O(1)` | `[ ]` Queued |
 
 ---
@@ -27,9 +27,9 @@ Prioritized queue of upcoming problems so every daily 15–40 minute DSA rep sta
 
 ---
 
-## 🚀 Priority Batch 3 — Next Step (Step 3.3 Hard / Binary Search Prep)
+## 🚀 Priority Batch 3 — Step 3.3 Hard Prep & Binary Search Intro
 
-- [ ] **[LC 118 — Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)** *(Row-by-row DP / `nCr` generation)*
-- [ ] **[LC 229 — Majority Element II](https://leetcode.com/problems/majority-element-ii/)** *(Extended Boyer-Moore for `> n/3`, up to 2 candidates)*
-- [ ] **[LC 15 — 3Sum](https://leetcode.com/problems/3sum/)** *(Sort + Two Pointers with duplicate skipping, `O(N^2)` / `O(1)`)*
 - [ ] **[LC 56 — Merge Intervals](https://leetcode.com/problems/merge-intervals/)** *(Sort by start time + merge overlapping intervals)*
+- [ ] **[LC 88 — Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)** *(Fill from back with 3 pointers, `O(M+N)` / `O(1)`)*
+- [ ] **[LC 152 — Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)** *(Track both `max_prod` and `min_prod` for negatives)*
+- [ ] **[LC 704 — Binary Search](https://leetcode.com/problems/binary-search/)** *(Step 4.1 Binary Search kickoff)*

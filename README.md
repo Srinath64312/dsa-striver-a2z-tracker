@@ -1,7 +1,7 @@
 # 🧠 DSA & LeetCode Tracker — Striver's A2Z Sheet
 
 ![Target](https://img.shields.io/badge/LeetCode%20Goal-200%2B%20Problems-blue?style=for-the-badge)
-![LeetCode Solved](https://img.shields.io/badge/LeetCode%20Solved-15%20%2F%20200-brightgreen?style=for-the-badge)
+![LeetCode Solved](https://img.shields.io/badge/LeetCode%20Solved-18%20%2F%20200-brightgreen?style=for-the-badge)
 ![Striver Sheet](https://img.shields.io/badge/Track-Striver%20A2Z%20Sheet-orange?style=for-the-badge)
 ![Profile](https://img.shields.io/badge/LeetCode-Srinath64312-0e2a52?style=for-the-badge)
 
@@ -15,9 +15,9 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 | Category | Target | Solved (LeetCode) | Remaining |
 | :--- | :---: | :---: | :---: |
 | **Easy** | 80 | 9 | 71 |
-| **Medium** | 100 | 6 | 94 |
+| **Medium** | 100 | 9 | 91 |
 | **Hard** | 20 | 0 | 20 |
-| **Total LeetCode** | **200** | **15** | **185** |
+| **Total LeetCode** | **200** | **18** | **182** |
 
 *(Plus 1 Striver-exclusive platform problem logged: Selection Sort #1031)*
 
@@ -43,6 +43,9 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 | 14 | Step 3.2: Arrays | [LC 2149 — Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | LeetCode | Medium | Dual Placement Pointers | `O(N)` | `O(N)` | [lc_2149_rearrange_array_elements_by_sign.py](./step_03_arrays/medium/lc_2149_rearrange_array_elements_by_sign.py) | Accepted (`python3`) — synced from LeetCode profile. |
 | 15 | Step 3.2: Arrays | [LC 31 — Next Permutation](https://leetcode.com/problems/next-permutation/) | LeetCode | Medium | Pivot + Swap + Suffix Reverse | `O(N)` | `O(1)` | [lc_0031_next_permutation.py](./step_03_arrays/medium/lc_0031_next_permutation.py) | Accepted (`python3`) — synced from LeetCode profile. |
 | 16 | Step 3.2: Arrays | [LC 128 — Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | LeetCode | Medium | Hash Set Sequence Starts | `O(N)` | `O(N)` | [lc_0128_longest_consecutive_sequence.py](./step_03_arrays/medium/lc_0128_longest_consecutive_sequence.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 17 | Step 3.2: Arrays | [LC 560 — Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode | Medium | Prefix Sum + Hash Map | `O(N)` | `O(N)` | [lc_0560_subarray_sum_equals_k.py](./step_03_arrays/medium/lc_0560_subarray_sum_equals_k.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 18 | Step 3.2: Arrays | [LC 73 — Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | LeetCode | Medium | In-Place Row0/Col0 Markers | `O(M*N)` | `O(1)` | [lc_0073_set_matrix_zeroes.py](./step_03_arrays/medium/lc_0073_set_matrix_zeroes.py) | Accepted (`python3`) — synced from LeetCode profile. |
+| 19 | Step 3.2: Arrays | [LC 48 — Rotate Image](https://leetcode.com/problems/rotate-image/) | LeetCode | Medium | Transpose + Row Reverse | `O(N^2)` | `O(1)` | [lc_0048_rotate_image.py](./step_03_arrays/medium/lc_0048_rotate_image.py) | Accepted (`python3`) — synced from LeetCode profile. |
 
 ---
 
@@ -50,11 +53,11 @@ Synchronized directly against verified LeetCode & Striver A2Z submissions with o
 
 Full queue, pattern hints, and target complexities are tracked in **[NEXT_QUEUE.md](./NEXT_QUEUE.md)**.
 
-### Immediate Next (Step 3.2 — Subarrays & 2D Matrix Mediums)
-- [ ] **[LC 560 — Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)** *(Prefix sum + frequency hash map, `O(N)` time, `O(N)` space)*
-- [ ] **[LC 73 — Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)** *(First row/col marker flags, `O(M*N)` time, `O(1)` space)*
-- [ ] **[LC 48 — Rotate Image](https://leetcode.com/problems/rotate-image/)** *(Transpose + reverse each row, `O(N^2)` time, `O(1)` space)*
+### Immediate Next (Step 3.2 & 3.3 — Matrix & Array Hard-Prep)
 - [ ] **[LC 54 — Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)** *(4-boundary traversal, `O(M*N)` time, `O(1)` extra space)*
+- [ ] **[LC 118 — Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)** *(Row-by-row DP, `O(N^2)` time)*
+- [ ] **[LC 229 — Majority Element II](https://leetcode.com/problems/majority-element-ii/)** *(Extended Boyer-Moore for `> n/3`, `O(N)` time, `O(1)` space)*
+- [ ] **[LC 15 — 3Sum](https://leetcode.com/problems/3sum/)** *(Sort + Two Pointers with duplicate skip, `O(N^2)` time, `O(1)` extra space)*
 - [ ] **Largest & Second Largest Element in an Array** *(Single-pass max + second-max without sorting, `O(N)` time, `O(1)` space)*
 
 ### Sorting Basics Backlog (Step 2)
@@ -84,9 +87,12 @@ dsa-striver-a2z-tracker/
     │   └── lc_1752_check_sorted_and_rotated.py # LeetCode 1752 (Circular Drops)
     └── medium/
         ├── lc_0031_next_permutation.py        # LeetCode 31 (Pivot + Suffix Reverse)
+        ├── lc_0048_rotate_image.py            # LeetCode 48 (Transpose + Row Reverse)
         ├── lc_0053_maximum_subarray.py        # LeetCode 53 (Kadane's Algorithm)
+        ├── lc_0073_set_matrix_zeroes.py       # LeetCode 73 (In-Place Markers)
         ├── lc_0075_sort_colors.py             # LeetCode 75 (Dutch National Flag)
         ├── lc_0128_longest_consecutive_sequence.py # LeetCode 128 (Hash Set Starts)
         ├── lc_0189_rotate_array.py            # LeetCode 189 (3-Step Reversal)
+        ├── lc_0560_subarray_sum_equals_k.py   # LeetCode 560 (Prefix Sum + Hash Map)
         └── lc_2149_rearrange_array_elements_by_sign.py # LeetCode 2149 (Dual Pointers)
 ```
